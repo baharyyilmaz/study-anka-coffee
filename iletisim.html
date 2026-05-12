@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Anka Coffee | İletişim</title>
+    <meta name="description" content="Study Anka Coffee iletişim, adres, çalışma saatleri ve harita bilgileri.">
+
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="images/favicon.png">
+
+    <!-- MODERN İKONLAR -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container nav">
+
+        <a href="index.html" class="logo" aria-label="Study Anka Coffee Ana Sayfa">
+            <img src="images/logo.png" alt="Study Anka Coffee logosu">
+        </a>
+
+        <button class="menu-btn" id="menuBtn" type="button" aria-label="Menüyü aç veya kapat" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav class="menu" id="menu" aria-label="Ana menü">
+            <a href="index.html">Ana Sayfa</a>
+            <a href="hakkimizda.html">Hakkımızda</a>
+            <a href="menu.html">Menü</a>
+            <a href="iletisim.html" class="active">İletişim</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <!-- İLETİŞİM HERO -->
+    <section class="page-hero contact-page-hero">
+        <img src="images/hakkimizdaa.png" alt="" class="contact-hero-bg">
+
+        <div class="contact-hero-overlay"></div>
+
+        <div class="container contact-hero-content">
+            <h1>İletişim</h1>
+        </div>
+    </section>
+
+    <!-- İLETİŞİM KARTLARI -->
+    <section class="section">
+        <div class="container">
+
+            <div class="contact-grid">
+
+                <article class="contact-card">
+                    <span class="contact-icon">
+                        <i data-lucide="phone"></i>
+                    </span>
+                    <h3>Telefon</h3>
+                    <p>0551 400 95 10</p>
+                </article>
+
+                <article class="contact-card">
+                    <span class="contact-icon">
+                        <i data-lucide="map-pin"></i>
+                    </span>
+                    <h3>Adres</h3>
+                    <p>Arabacıalanı, 1. Cad. No:9/A, 54050 Serdivan/Sakarya</p>
+                </article>
+
+<article class="contact-card">
+    <span class="contact-icon">
+        <svg class="instagram-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="1"></circle>
+        </svg>
+    </span>
+    <h3>Instagram</h3>
+    <a href="https://www.instagram.com/studyankacoffee/" target="_blank" rel="noopener">
+        @studyankacoffee
+    </a>
+</article>
+
+            </div>
+
+            <div class="contact-grid second-grid">
+
+                <article class="contact-card">
+                    <span class="contact-icon">
+                        <i data-lucide="clock-3"></i>
+                    </span>
+                    <h3>Çalışma Saatleri</h3>
+                    <p>Her gün: 10.00 - 23.00</p>
+                </article>
+
+                <article class="contact-card">
+                    <span class="contact-icon">
+                        <i data-lucide="navigation"></i>
+                    </span>
+                    <h3>Konum</h3>
+                    <p>Serdivan merkezde, kolay ulaşılabilir konum.</p>
+                </article>
+
+                <article class="contact-card">
+                    <span class="contact-icon">
+                        <i data-lucide="info"></i>
+                    </span>
+                    <h3>Bilgi</h3>
+                    <p>Ders çalışmak, kahve molası vermek ve huzurlu vakit geçirmek için bizi ziyaret edebilirsiniz.</p>
+                </article>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- NEREDEYİZ VIDEO + HARİTA -->
+    <section class="location-section">
+        <div class="container">
+
+            <div class="location-title">
+                <span>NEREDEYİZ?</span>
+                <h2>Study Anka Coffee’ye Ulaşmak Çok Kolay</h2>
+                <p>
+                    Serdivan’ın kalbinde, Arabacıalanı’nda bulunan Study Anka Coffee, kolay ulaşılabilir konumuyla
+                    seni bekliyor. İster toplu taşıma ile gel, ister özel aracınla; rahat bir şekilde bize ulaşabilirsin.
+                </p>
+            </div>
+
+            <div class="location-wrapper">
+
+                <div class="location-video">
+                    <video autoplay muted loop playsinline>
+                        <source src="images/videoharita.mp4" type="video/mp4">
+                        Tarayıcınız video etiketini desteklemiyor.
+                    </video>
+                </div>
+
+                <div class="location-map">
+                    <iframe
+                        title="Study Anka Coffee Konum Haritası"
+                        src="https://www.google.com/maps?q=Arabacıalanı,%201.%20Cad.%20No:9/A,%2054050%20Serdivan/Sakarya&output=embed"
+                        allowfullscreen
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <img src="images/footerplan.png" alt="" class="footer-bg">
+
+    <div class="footer-overlay"></div>
+
+    <div class="footer-inner">
+
+        <div class="footer-logo">
+            <img src="images/footerlogo.png" alt="Study Anka Coffee Logo">
+            <p>Serdivan’da kahve, huzur ve çalışma keyfi.</p>
+        </div>
+
+        <div class="footer-content">
+
+            <div class="footer-box">
+                <h3>Adres</h3>
+                <p>
+                    Arabacıalanı, 1. Cad. No:9/A<br>
+                    54050 Serdivan/Sakarya
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Çalışma Saatleri</h3>
+                <p class="footer-hours">
+                    Pazartesi - Pazar<br>
+                    10.00 - 23.00
+                </p>
+            </div>
+
+            <div class="footer-box">
+                <h3>Sosyal Medya</h3>
+
+                <div class="social-links">
+
+                    <a href="https://www.instagram.com/studyankacoffee/" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <span class="social-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5Zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7Zm5 3.5A4.5 4.5 0 1 1 12 16.5 4.5 4.5 0 0 1 12 7.5Zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5Zm5.25-2.25a1.05 1.05 0 1 1-1.05 1.05 1.05 1.05 0 0 1 1.05-1.05Z"/>
+                            </svg>
+                        </span>
+                        <span>Instagram</span>
+                    </a>
+
+                    <a href="https://www.facebook.com/people/StudyAnka-Coffee/61588333473241/" target="_blank" rel="noopener noreferrer" class="social-link">
+                        <span class="social-icon">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M13.5 22v-8h2.7l.4-3h-3.1V9.1c0-.9.3-1.5 1.6-1.5h1.7V4.9A22.4 22.4 0 0 0 14.3 4c-2.5 0-4.2 1.5-4.2 4.4V11H7.3v3h2.8v8h3.4Z"/>
+                            </svg>
+                        </span>
+                        <span>Facebook</span>
+                    </a>
+
+                </div>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 Study Anka Coffee. Tüm hakları saklıdır.</p>
+        </div>
+
+    </div>
+</footer>
+
+<button class="scroll-top" id="scrollTopBtn" aria-label="Yukarı çık">
+    ↑
+</button>
+
+<!-- LUCIDE İKONLARI ÇALIŞTIRIR -->
+<script>
+    lucide.createIcons();
+</script>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
